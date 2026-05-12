@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://c56pq54n50jab"]
+
+[ext_resource type="Script" uid="uid://cnq8l5cdr23mj" path="res://Scripts/Planta.gd" id="1_v2ayp"]
+[ext_resource type="Texture2D" uid="uid://bg6cof1kamn6" path="res://icon.svg" id="2_i3y1r"]
+[ext_resource type="Script" uid="uid://cq6b8woffs144" path="res://Scripts/health_component.gd" id="3_r7xqk"]
+[ext_resource type="Script" uid="uid://w2hgb0lpge4q" path="res://Scripts/level_component.gd" id="4_atdg2"]
+
+[node name="Planta" type="Node2D" unique_id=787053834]
+script = ExtResource("1_v2ayp")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1802978563]
+texture = ExtResource("2_i3y1r")
+
+[node name="HealthComponent" type="Node" parent="." unique_id=1681807335]
+script = ExtResource("3_r7xqk")
+metadata/_custom_type_script = "uid://cq6b8woffs144"
+
+[node name="LevelComponent" type="Node" parent="." unique_id=1396381345]
+script = ExtResource("4_atdg2")
+metadata/_custom_type_script = "uid://w2hgb0lpge4q"
